@@ -5,21 +5,33 @@
   <project_license>PostgreSQL</project_license>
   <developer_name>pgAdmin Development Team</developer_name>
   <summary>Admin and development platform for PostgreSQL</summary>
+   <summary xml:lang="de">Verwaltungs- und Entwicklungsplattform für PostgreSQL</summary>
    <description>
     <p>pgAdmin is the most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world. </p>
 
+    <p xml:lang="de">pgAdmin ist die beliebteste und funktionsreichste quelloffene Verwaltungs- und Entwicklungsplattform für PostgreSQL, das fortschrittlichste quelloffene Datenbanksystem der Welt.</p>
+
     <ul>
       <li>Multiplatform Support: Available on Windows, macOS, and Linux, with a web-based interface for remote access.</li>
+      <li xml:lang="de">Plattformübergreifend: Verfügbar für Windows, macOS und Linux, mit einer Weboberfläche für den Fernzugriff.</li>
       <li>Advanced Query Tool: Supports syntax highlighting, code completion, and error indicators for writing and executing SQL queries.</li>
+      <li xml:lang="de">SQL-Abfragewerkzeug: Unterstützt beim Schreiben und Ausführen von SQL-Abfragen mit Syntaxhervorhebung, Codevervollständigung und Fehlerhinweisen.</li>
       <li>Database Management: Tools for creating, modifying, and deleting databases, tables, and other objects, plus data export/import capabilities.</li>
+      <li xml:lang="de">Datenbankverwaltung: Datenbanken, Tabellen und andere Objekte erstellen, ändern und löschen sowie Daten importieren und exportieren.</li>
       <li>Schema Design: ERD Tool for designing and documenting schemas.</li>
+      <li xml:lang="de">Schemaentwurf: Datenbankschemata mit einem Werkzeug für Entitäts-Beziehungs-Diagramme entwerfen und dokumentieren.</li>
       <li>Routine Maintenance: Auto-vacuum management, backup, restore, and vacuum on demand.</li>
+      <li xml:lang="de">Regelmäßige Wartung: Autovacuum verwalten, Sicherungen erstellen und wiederherstellen sowie VACUUM bei Bedarf ausführen.</li>
       <li>Monitoring Dashboard: Tools for monitoring database performance and health.</li>
+      <li xml:lang="de">Überwachungsdashboard: Leistung und Zustand der Datenbanken im Blick behalten.</li>
       <li>User Management: Detailed permissions and access controls for secure database access.</li>
+      <li xml:lang="de">Benutzerverwaltung: Detaillierte Berechtigungen und Zugriffskontrollen für einen sicheren Datenbankzugriff.</li>
       <li>Regular Updates and Community Support: Benefit from regular updates, comprehensive documentation, and community forums for support.</li>
+    <li xml:lang="de">Regelmäßige Updates und Unterstützung aus der Community: Profitieren Sie von regelmäßigen Updates, einer ausführlichen Dokumentation und Hilfe in Community-Foren.</li>
     </ul>
 
     <p>pgAdmin 4 simplifies PostgreSQL database management, making it accessible and efficient for developers, database administrators, and data analysts alike.</p>
+  <p xml:lang="de">pgAdmin 4 erleichtert die Verwaltung von PostgreSQL-Datenbanken. Damit können Entwicklungsteams, Datenbankadministratoren und Datenanalysten effizient arbeiten.</p>
   </description>
   <launchable type="desktop-id">org.pgadmin.pgadmin4.desktop</launchable>
   <content_rating type="oars-1.1"/>
@@ -32,18 +44,22 @@
   <screenshots>
     <screenshot type="default">
       <caption>Welcome screen</caption>
+      <caption xml:lang="de">Willkommensbildschirm</caption>
       <image type="source" environment="gnome">https://raw.githubusercontent.com/flathub/org.pgadmin.pgadmin4/19c88423b13885498a83991b9da75dd32ff8cd6b/img/welcome.png</image>
     </screenshot>
     <screenshot type="default">
       <caption>Welcome screen, dark theme</caption>
+      <caption xml:lang="de">Willkommensbildschirm im dunklen Design</caption>
       <image type="source" environment="gnome:dark">https://raw.githubusercontent.com/flathub/org.pgadmin.pgadmin4/19c88423b13885498a83991b9da75dd32ff8cd6b/img/welcome-dark.png</image>
     </screenshot>
     <screenshot>
       <caption>Server dashboard</caption>
+      <caption xml:lang="de">Server-Dashboard</caption>
       <image type="source" environment="gnome">https://raw.githubusercontent.com/flathub/org.pgadmin.pgadmin4/19c88423b13885498a83991b9da75dd32ff8cd6b/img/dashboard.png</image>
     </screenshot>
     <screenshot>
       <caption>Server dashboard, dark theme</caption>
+      <caption xml:lang="de">Server-Dashboard im dunklen Design</caption>
       <image type="source" environment="gnome:dark">https://raw.githubusercontent.com/flathub/org.pgadmin.pgadmin4/19c88423b13885498a83991b9da75dd32ff8cd6b/img/dashboard-dark.png</image>
     </screenshot>
   </screenshots>
