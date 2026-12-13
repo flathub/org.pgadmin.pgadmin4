@@ -14,7 +14,13 @@ The script uses Python 3.13 to match Freedesktop 25.08 and lets uv provide the g
 
 1. Update both pgAdmin package URLs and SHA256 checksums in `org.pgadmin.pgadmin4.yml`. Keep the server and desktop packages on the same version and Debian distribution.
 2. Update `PGADMIN_VERSION` in `regen-pip.sh`, for example from `9_16` to `9_17`, then run `./regen-pip.sh` to regenerate `python3-requirements_filtered.yaml`.
-3. Check the generated dependencies for environment-marker omissions, including `backports.zstd` on Python 3.13. Fix the generator inputs or options in `regen-pip.sh` and rerun it if needed. Do not edit `python3-requirements_filtered.yaml` manually.
+3. Check the generated dependencies for environment-marker errors, including a
+   missing `backports.zstd` or duplicate `WTForms` modules on Python 3.13. Fix
+   the generator inputs or options in `regen-pip.sh` and rerun it if needed.
+   Do not edit `python3-requirements_filtered.yaml` manually. Check that the
+   separately packaged `bcrypt` and `cryptography` wheels satisfy upstream's
+   version constraints, and that the `pydantic-core` wheel matches the version
+   resolved for `pydantic`.
 4. Add the release version, upstream release date and release-notes URL to `org.pgadmin.pgadmin4.metainfo.xml`.
 5. Validate and build the update:
 

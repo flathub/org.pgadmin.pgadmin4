@@ -61,8 +61,8 @@ modules:
     sources:
       - type: file
         url: 
-          https://files.pythonhosted.org/packages/d4/8d/5e43d9584b3b3591a6f9b68f755a4da879a59712981ef5ad2a0ac1379f7a/bcrypt-5.0.0-cp39-abi3-manylinux_2_34_x86_64.whl
-        sha256: 611f0a17aa4a25a69362dcc299fda5c8a3d4f160e2abb3831041feb77393a14a
+          https://files.pythonhosted.org/packages/3b/ea/63cd38fe774eb32fdbcce1891e78881d9aa76c559f1e14b3fb7cc4009aac/bcrypt-5.1.0-cp39-abi3-manylinux_2_34_x86_64.whl
+        sha256: af2ca94022c194383f2ce348b865b263d9da264e410333126cb3967698f2b638
 
   - name: python3-pycparser
     buildsystem: simple
@@ -100,8 +100,19 @@ modules:
     sources:
       - type: file
         url: 
-          https://files.pythonhosted.org/packages/da/3a/f05e32c99d440c9bb891ea0e36c9091891e36be5a9a87ab2ee6ea20729f6/cryptography-50.0.0-cp311-abi3-manylinux_2_34_x86_64.whl
-        sha256: 82148ec5bddac30b51a5b3c1945075f896fa022cb93f8e4a01e9f6ee95292c5f
+          https://files.pythonhosted.org/packages/d3/69/2c833a049475e0a3444e94c7d0aca0aa51d166374a449b09e92ac98138de/cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl
+        sha256: 9dab55f57c74c3cad24c323bacbbd04be4705ba6eb0d92e920b1fc4837ed5079
+
+  - name: python3-pydantic-core
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-index --no-deps --find-links=file://${PWD} --prefix=${FLATPAK_DEST}
+        pydantic-core
+    sources:
+      - type: file
+        url:
+          https://files.pythonhosted.org/packages/13/c2/62015187d0e986dafc530ea4df390fce3d3379c744959148806668d40ab9/pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+        sha256: cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844
 
   - python3-requirements_filtered.yaml
 
@@ -116,9 +127,9 @@ modules:
     sources:
       - type: file
         url: 
-          https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/trixie/dists/pgadmin4/main/binary-amd64/pgadmin4-server_9.19-1.trixie_amd64.deb
+          https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/trixie/dists/pgadmin4/main/binary-amd64/pgadmin4-server_9.20-1.trixie_amd64.deb
         dest-filename: pgadmin-server.deb
-        sha256: 31bb45844e179ca8979b14fccf49d59c17b7febd40061c47175443a1d35f8186
+        sha256: c0c43dd3dacfaa751d3c9911073086a163ac04c180f6c6eface342d0553095b9
         x-checker-data:
           type: anitya
           project-id: 6603
@@ -142,9 +153,9 @@ modules:
     sources:
       - type: file
         url: 
-          https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/trixie/dists/pgadmin4/main/binary-amd64/pgadmin4-desktop_9.19-1.trixie_amd64.deb
+          https://ftp.postgresql.org/pub/pgadmin/pgadmin4/apt/trixie/dists/pgadmin4/main/binary-amd64/pgadmin4-desktop_9.20-1.trixie_amd64.deb
         dest-filename: pgadmin-desktop.deb
-        sha256: d7d55841743067bc6a97f84ce622cb1f236cd35d7a3f4954bdf18b1763b0d46f
+        sha256: a01934c22f254af681f3519ce5b77eb44c8bdc8571460e716836b1d3614f7dec
         x-checker-data:
           type: anitya
           project-id: 6603
