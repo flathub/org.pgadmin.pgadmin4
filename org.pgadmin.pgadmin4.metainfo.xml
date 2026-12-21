@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
   <id>org.pgadmin.pgadmin4</id>
-  <name>pgAdmin 4</name>
+  <name translate="no">pgAdmin 4</name>
   <project_license>PostgreSQL</project_license>
   <developer_name>pgAdmin Development Team</developer_name>
   <summary>Admin and development platform for PostgreSQL</summary>
